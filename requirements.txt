@@ -1,0 +1,5 @@
+pyspark==3.5.1
+pytest==8.2.0
+pytest-spark==0.6.0
+pyyaml==6.0.1
+python-dotenv==1.0.1
