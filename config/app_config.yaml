@@ -1,0 +1,12 @@
+app:
+  name: MyPySparkApp
+  master: local[*]
+  log_level: WARN
+
+spark:
+  sql.adaptive.enabled: "true"
+  sql.shuffle.partitions: "200"
+
+paths:
+  input: data/input/
+  output: data/output/
